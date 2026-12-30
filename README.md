@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:6D28D9,100:00E5FF&height=230&section=header&text=ILYOSBEK%20ORTIQOV&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SECOND%20HOKAGE&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:6D28D9,100:00E5FF&height=230&section=header&text=ILYOSBEK%20ORTIQOV&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=    SHADOW%20HOKAGE&descAlignY=58" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=AI-Powered+Developer;Aspiring+Full-Stack+Engineer;Future+AI+Agent+Builder;Build.+Learn.+Automate.+Evolve." />
 
