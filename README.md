@@ -1,28 +1,41 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:6D28D9,100:00E5FF&height=220&section=header&text=Ilyosbek%20Ortiqov&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SHADOW%20HOKAGE&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:6D28D9,100:00E5FF&height=230&section=header&text=ILYOSBEK%20ORTIQOV&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SECOND%20HOKAGE&descAlignY=58" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=AI-Powered+Developer;Aspiring+Full-Stack+Engineer;Future+AI+Agent+Builder;Build.+Learn.+Automate.+Evolve." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=AI-Powered+Developer;Aspiring+Full-Stack+Engineer;Future+AI+Agent+Builder;Build.+Learn.+Automate.+Evolve." />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=seconthokage&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)
+<img src="https://komarev.com/ghpvc/?username=seconthokage&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS"/>
 
 </div>
 
-## ⚡ 01 // ABOUT ME
+---
+
+## <img src="https://api.iconify.design/lucide/user-round.svg?color=%2300E5FF" width="25"/> 01 — ABOUT ME
 
 ```javascript
-const shadowHokage = {
+const developer = {
     name: "Ilyosbek Ortiqov",
-    username: "seconthokage",
+    alias: "Second Hokage",
     location: "Quvasoy, Fergana, Uzbekistan",
     role: "AI-Powered Developer",
-    focus: ["Frontend", "AI Integration", "Web Applications"],
-    learning: ["AI Agents", "Backend Development"],
-    mindset: "Build. Learn. Automate. Evolve.",
-    status: "Always evolving"
+
+    skills: {
+        frontend: ["HTML", "CSS", "JavaScript", "React"],
+        styling: ["Tailwind CSS"],
+        backend: ["Node.js", "API Integration"],
+        ai: ["Prompt Engineering", "AI-Assisted Development"]
+    },
+
+    currentlyLearning: [
+        "AI Agents",
+        "Intelligent Automation",
+        "Backend Architecture"
+    ],
+
+    mindset: "Build. Learn. Automate. Evolve."
 };
 ```
 
@@ -30,109 +43,168 @@ I'm a young developer from Uzbekistan, passionate about
 building modern web applications and AI-powered digital
 products.
 
-I combine frontend development, creative thinking, and
-artificial intelligence to turn ideas into functional
-applications.
+I combine human creativity, software development, and
+artificial intelligence to transform ideas into functional
+digital experiences.
 
-My current focus is expanding my full-stack capabilities,
-understanding backend architecture, and building intelligent
-AI agents.
+My strongest focus is frontend development, AI-assisted
+engineering, and frontend-backend integration.
 
-## 🧠 02 // AI-POWERED DEVELOPMENT
+I'm currently expanding my backend knowledge and exploring
+the next generation of autonomous AI agents.
 
-I see AI as more than a code generator. It is a development
-partner that helps me turn ideas into structured solutions.
+---
 
-My approach to AI-assisted development:
+## <img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%2300E5FF" width="25"/> 02 — AI ENGINEERING
 
-- Translating ideas into clear technical requirements.
-- Using structured prompts to guide development.
-- Breaking complex projects into manageable components.
-- Iterating on generated code and user interfaces.
-- Connecting frontend applications with backend services.
-- Exploring AI agents and intelligent automation.
+I don't see AI as just a code generator.
+I see it as a powerful engineering partner.
 
-My goal is to become a developer who can effectively combine
-human creativity, software engineering, and artificial
-intelligence.
+My approach is to guide AI with clear instructions,
+structured requirements, and continuous refinement.
+
+| Capability | Focus |
+|---|---|
+| <img src="https://api.iconify.design/lucide/terminal.svg?color=%2300E5FF" width="18"/> Prompt Engineering | Structured instructions and technical requirements |
+| <img src="https://api.iconify.design/lucide/workflow.svg?color=%2300E5FF" width="18"/> AI Orchestration | Breaking complex tasks into manageable steps |
+| <img src="https://api.iconify.design/lucide/code-2.svg?color=%2300E5FF" width="18"/> AI-Assisted Coding | Generating, reviewing and refining code |
+| <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%2300E5FF" width="18"/> Product Development | Transforming ideas into functional interfaces |
+| <img src="https://api.iconify.design/lucide/network.svg?color=%2300E5FF" width="18"/> API Integration | Connecting frontend and backend services |
+| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300E5FF" width="18"/> AI Agents | Currently learning autonomous agent development |
+
+### Development Workflow
+
+```text
+IDEA
+  |
+  v
+REQUIREMENTS
+  |
+  v
+AI INSTRUCTIONS
+  |
+  v
+DEVELOPMENT
+  |
+  v
+TEST & REFINE
+  |
+  v
+FINAL PRODUCT
+```
 
 > AI is my co-pilot. Creativity is my direction.
 
-## 💻 03 // TECH ARSENAL
+---
+
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%2300E5FF" width="25"/> 03 — TECH ARSENAL
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=339933)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)
-![AI](https://img.shields.io/badge/AI_Assisted_Development-0D1117?style=for-the-badge&logo=openai&logoColor=00E5FF)
+### FRONTEND
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark"/>
+
+### BACKEND & INTEGRATION
+
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark"/>
+
+### DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=github,git,vscode&theme=dark"/>
+
+### ARTIFICIAL INTELLIGENCE
+
+<img src="https://img.shields.io/badge/AI_Assisted_Development-080B14?style=for-the-badge&logo=openai&logoColor=00E5FF"/>
+
+<img src="https://img.shields.io/badge/Prompt_Engineering-080B14?style=for-the-badge&logo=googlegemini&logoColor=A855F7"/>
+
+<img src="https://img.shields.io/badge/AI_Agents-Learning-080B14?style=for-the-badge&logo=probot&logoColor=00E5FF"/>
 
 </div>
 
-### Development Focus
+---
 
-- Frontend development and responsive interfaces.
-- API integration and frontend-backend communication.
-- AI-assisted software development.
-- Learning backend architecture and AI agent systems.
+## <img src="https://api.iconify.design/lucide/folder-code.svg?color=%2300E5FF" width="25"/> 04 — SELECTED PROJECTS
 
-## 🚀 04 // SELECTED PROJECTS
+### <img src="https://api.iconify.design/lucide/utensils.svg?color=%23A855F7" width="22"/> NEXORA
 
-### 🍽️ NEXORA — Restaurant Management SaaS
+**Restaurant Management SaaS**
 
-A modern multi-restaurant platform designed for restaurant
-management, online ordering, table reservations, and
-real-time order tracking.
+A modern digital platform focused on restaurant
+management, online ordering, reservations, and
+administrative workflows.
 
-[Explore Repository](https://github.com/seconthokage/RestarantAdminPanel)
+[![Repository](https://img.shields.io/badge/Explore_Repository-080B14?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/seconthokage/RestarantAdminPanel)
 
-### 🎓 Teacher Admin Panel
+### <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23A855F7" width="22"/> Teacher Admin Panel
 
-An administration dashboard designed for teachers and
-educational management.
+**Education Management Dashboard**
 
-[Explore Repository](https://github.com/seconthokage/TeacherAdminPanel)
+A web-based administration interface designed for
+teachers and educational management.
 
-## 📡 05 // CURRENT MISSION
+[![Repository](https://img.shields.io/badge/Explore_Repository-080B14?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/seconthokage/TeacherAdminPanel)
 
-- Building intelligent AI agents.
-- Exploring AI-powered automation.
-- Improving backend development skills.
-- Creating modern and scalable web applications.
-- Growing into a full-stack AI-powered engineer.
+---
 
-## 📊 06 // GITHUB ANALYTICS
+## <img src="https://api.iconify.design/lucide/target.svg?color=%2300E5FF" width="25"/> 05 — CURRENT MISSION
+
+- [x] Frontend Development
+- [x] Responsive Web Interfaces
+- [x] AI-Assisted Development
+- [x] Frontend-Backend Integration
+- [ ] Independent Backend Development
+- [ ] Autonomous AI Agents
+- [ ] Multi-Agent Systems
+- [ ] Advanced Full-Stack Architecture
+
+---
+
+## <img src="https://api.iconify.design/lucide/chart-no-axes-combined.svg?color=%2300E5FF" width="25"/> 06 — GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=seconthokage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=A855F7"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=seconthokage&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B14&title_color=00E5FF&icon_color=A855F7"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seconthokage&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00E5FF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seconthokage&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B14&title_color=00E5FF"/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=seconthokage&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=A855F7&currStreakLabel=00E5FF"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=seconthokage&bg_color=0d1117&color=00e5ff&line=a855f7&point=ffffff&area=true&hide_border=true"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=seconthokage&theme=tokyonight&hide_border=true&background=080B14&ring=00E5FF&fire=A855F7&currStreakLabel=00E5FF"/>
 
 </div>
 
-## 🌐 07 // CONNECT WITH ME
+---
+
+## <img src="https://api.iconify.design/lucide/activity.svg?color=%2300E5FF" width="25"/> 07 — CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://www.instagram.com/1232.pg/)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=seconthokage&bg_color=080B14&color=00E5FF&line=A855F7&point=FFFFFF&area=true&hide_border=true"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/seconthokage)
+</div>
 
-<br/>
+---
 
-**BUILD. LEARN. AUTOMATE. EVOLVE.**
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%2300E5FF" width="25"/> 08 — CONNECT WITH ME
 
-`[ SHADOW HOKAGE // SYSTEM ONLINE ]`
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:6D28D9,100:00E5FF&height=100&section=footer" width="100%"/>
+<a href="https://github.com/seconthokage">
+<img src="https://skillicons.dev/icons?i=github&theme=dark" width="48"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://www.instagram.com/1232.pg/">
+<img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="48"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LOCATION-QUVASOY%2C_UZBEKISTAN-080B14?style=for-the-badge&logo=googlemaps&logoColor=00E5FF"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=BUILD.+LEARN.+AUTOMATE.+EVOLVE.;SECOND+HOKAGE+%2F%2F+SYSTEM+ONLINE"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,50:6D28D9,100:00E5FF&height=120&section=footer" width="100%"/>
 
 </div>
