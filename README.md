@@ -197,6 +197,10 @@ teachers and educational management.
 <img src="https://skillicons.dev/icons?i=instagram&theme=dark" width="48"/>
 </a>
 
+<a href="https://t.me/seconthokage">
+  <img src="https://api.iconify.design/logos/telegram.svg" width="48" alt="Telegram"/>
+</a>
+
 <br/><br/>
 
 <img src="https://img.shields.io/badge/LOCATION-QUVASOY%2C_UZBEKISTAN-080B14?style=for-the-badge&logo=googlemaps&logoColor=00E5FF"/>
